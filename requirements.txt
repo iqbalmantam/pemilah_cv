@@ -1,6 +1,7 @@
 streamlit
-PyPDF2
+pypdf
 pandas
 python-docx
 groq
 altair
+openpyxl
